@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+# extra
+uv.lock
+
+# Virtual environments
+.venv
+
+# miscellenious
+test.py
+
+# Credentials
+service_account.json
+.env
