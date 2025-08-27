@@ -16,4 +16,12 @@ test.py
 
 # Credentials
 service_account.json
+OAuthClient.json
+token.json
+credentials.json
+token.pickle
 .env
+
+# other files
+run_server.py
+Test
